@@ -1,0 +1,13 @@
+,0
+dst_host_count,0.1666
+dst_host_srv_count,0.1521
+serror_rate,0.0899
+srv_count,0.0811
+count,0.072
+rerror_rate,0.071
+diff_srv_rate,0.0634
+dst_bytes,0.0569
+same_srv_rate,0.053
+failed_logins,0.0411
+src_bytes,0.0371
+hot,0.0302

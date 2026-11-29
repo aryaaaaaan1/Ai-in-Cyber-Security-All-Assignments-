@@ -1,0 +1,6 @@
+Model: Random Forest
+
+Normal  (76% confidence)  <- Ordinary web browsing
+DoS     (100% confidence)  <- SYN flood style burst
+Probe   (94% confidence)  <- Port scan across services
+R2L     (100% confidence)  <- SSH password guessing

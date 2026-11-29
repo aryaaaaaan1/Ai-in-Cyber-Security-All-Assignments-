@@ -1,0 +1,5 @@
+,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,cv_macro_f1_mean,cv_macro_f1_std
+Logistic Regression,0.938,0.9474,0.9185,0.9321,0.938,0.9338,0.006
+Decision Tree,0.9217,0.9221,0.9054,0.9132,0.9219,0.9174,0.0058
+Random Forest,0.9434,0.9628,0.9214,0.9403,0.9434,0.944,0.0036
+Gradient Boosting,0.9422,0.9603,0.9207,0.9389,0.9422,0.9431,0.004
